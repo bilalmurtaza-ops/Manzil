@@ -33,7 +33,7 @@ Every year, hundreds of thousands of Pakistani Matriculation (SSC, Class 9 & 10)
 
 ### 3. Ustaad AI & Multimodal Study Tools
 Powered by **Google Gemini** with a **2-axis fallback architecture** (model chains + multi-key quota pool) and strict JSON-schema structured outputs:
-- **Ustaad AI Tutor:** Bilingual tutor (English, Urdu, and Roman Urdu) grounded in Pakistan Matriculation / BISE context, with **on-device speech-to-text voice input** (`expo-speech-recognition`) and live audio waveform feedback.
+- **Ustaad AI Tutor:** Bilingual tutor (English, Urdu, and Roman Urdu) with **on-device speech-to-text voice input** (`expo-speech-recognition`) and live audio waveform feedback. Every request injects a personalized `systemInstruction` context block (`APP_CONTEXT` + `profileContext`) carrying the student's **name, class level (SSC Part I/II), study group, Punjab BISE board, full subject list, exam start date, daily study budget, and self-rated weak subjects**, so Ustaad answers in board-exam style without generic prompting.
 - **Board-Style MCQ Quizzes:** Chapter-specific objective-paper quizzes whose scores feed directly into the readiness model.
 - **Answer Grader:** Photograph a handwritten answer and get BISE-examiner-style marking calibrated to **2, 5, 8, and 10-mark** question bands, showing strengths and where marks were lost.
 - **Snap to Study:** Photograph textbook pages or class notes to automatically extract **flashcards**.
